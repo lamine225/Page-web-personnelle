@@ -1,0 +1,141 @@
+body{
+   margin: 0;
+   padding: 0%;
+   font-family: Arial, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 6em;
+    position: fixed;
+    padding-left: 50px;
+    background-color: #EEEBD9;
+    box-shadow: 0px 0px 30px black;
+    width: 100%;
+}
+
+.nom{
+    display: flex;
+    flex-direction: center;
+    align-items: center;
+    font-size: 17px;
+}
+.nom span{
+    color: brown;
+}
+.nom h2{
+    font-size: 50px;
+    padding-bottom: 3px;
+}
+ul{
+    list-style: none;
+    padding-right: 80px;
+}
+li a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    margin: 0 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+li a:hover{
+    color:darkgrey;
+}
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 50px 80px 50px 80px;
+    background-color: #282427;
+    color: white    ;  
+}
+.presentation p{
+    font-size: 70px;
+    font-weight: bolder;
+}
+.presentation span{
+    font-size: 110px;
+    color: #EEEBD9;
+}
+img{
+    object-fit: cover;
+    height: 560px;
+    width: 560px;
+    border: 10px solid black;
+    border-radius: 50%;
+    box-shadow: 0 0 50px black, 0 0 100px black;
+}
+img:hover{
+    scale: 1.1;
+}
+.passion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh; 
+    padding: 50px 150px 50px 150px;
+    gap:150px;
+    background-color: #EEEBD9;
+    color:  #282427;
+}
+.image{
+    object-fit: cover;
+    height: 580px;
+    width: 580px;
+    border: 10px solid black;
+    border-radius: 10%;
+    box-shadow: 0 0 50px black, 0 0 100px black;
+}
+.Savoir{
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: justify;
+}
+.contact {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  background-color: #282427;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column; 
+  gap: 20px;
+  width: 500px;
+}
+.boite{
+  background-color: #EEEBD9;
+  padding: 70px;
+  border-radius: 10px;
+  box-shadow: 0 0 50px black, 0 0 100px black;
+}
+.contact button {
+  align-self: center;
+}
+.contact input, .contact textarea {
+  padding: 10px;
+  font-size: 20px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+}
+.contact textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+.contact input:focus, .contact textarea:focus {
+  outline: none;
+}
+.contact button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
